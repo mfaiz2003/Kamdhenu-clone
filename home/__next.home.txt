@@ -1,0 +1,4 @@
+1:"$Sreact.fragment"
+2:I[35574,["/Kamdhenu-clone/_next/static/chunks/b2698baa8dc0a7a6.js","/Kamdhenu-clone/_next/static/chunks/0f86856bede9bc51.js"],"default"]
+3:I[47406,["/Kamdhenu-clone/_next/static/chunks/b2698baa8dc0a7a6.js","/Kamdhenu-clone/_next/static/chunks/0f86856bede9bc51.js"],"default"]
+0:{"buildId":"l2E2qgkC0behCk1Ye8DYU","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}
